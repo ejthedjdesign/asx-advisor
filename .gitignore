@@ -1,0 +1,26 @@
+# Personal research data — not tracked
+watchlist.json
+theses.json
+events.json
+
+# Generated HTML reports
+reports/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Logs & debug
+debug.log
+*.log
+
+# Platform-specific launcher (users should create their own)
+asx.bat
+
+# IDE
+.vscode/
+.idea/

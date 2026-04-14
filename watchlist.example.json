@@ -1,0 +1,76 @@
+{
+  "asx": [
+    {
+      "code": "XYZ",
+      "entry_target": 25.0,
+      "status": "watching",
+      "note": "Short description of why you're watching this stock",
+      "added": "2026-01-01",
+      "sector": "Gold Mining",
+      "verdict": "STRONG BUY",
+      "verdict_lean": "buy",
+      "priority": 1,
+      "report_date": "2026-01-01",
+      "bull_case": "Describe the scenario where this stock significantly outperforms.",
+      "bear_case": "Describe the scenario where the thesis breaks down.",
+      "entry_condition": "Specific price level or technical/fundamental trigger to initiate a position.",
+      "stop_note": "The condition (price or fundamental) that signals your thesis is wrong.",
+      "catalysts": [
+        {"date": "2026-08-01", "label": "Full-year results", "impact": "HIGH"},
+        {"date": "2026-07-15", "label": "Quarterly production report", "impact": "MEDIUM"}
+      ],
+      "watch": [
+        {"type": "macro",  "label": "Gold spot price", "detail": "Critical floor at $X/oz."},
+        {"type": "price",  "label": "50-day MA",       "detail": "Price reclaim = trend confirmation."},
+        {"type": "intel",  "label": "Short interest",  "detail": "Rising short % above 5% = caution."},
+        {"type": "time",   "label": "Results date",    "detail": "Don't overload before results on a run."}
+      ]
+    }
+  ],
+  "us": [
+    {
+      "code": "XYZ",
+      "entry_target": 100.0,
+      "status": "watching",
+      "note": "Short description",
+      "added": "2026-01-01",
+      "sector": "Defence / Aerospace",
+      "verdict": "BUY",
+      "verdict_lean": "buy",
+      "priority": 2,
+      "report_date": "2026-01-01",
+      "bull_case": "Bull scenario description.",
+      "bear_case": "Bear scenario description.",
+      "entry_condition": "Entry trigger description.",
+      "stop_note": "Stop-loss condition.",
+      "catalysts": [
+        {"date": "2026-04-21", "label": "Q1 earnings", "impact": "HIGH"}
+      ],
+      "watch": [
+        {"type": "macro", "label": "Defence budget news", "detail": "Watch Congressional debates."}
+      ]
+    }
+  ],
+  "crypto": [
+    {
+      "code": "BTC",
+      "entry_target": 75000,
+      "status": "watching",
+      "note": "Short description",
+      "added": "2026-01-01",
+      "sector": "Crypto",
+      "verdict": "SPECULATIVE BUY",
+      "verdict_lean": "buy",
+      "priority": 4,
+      "report_date": "2026-01-01",
+      "bull_case": "Bull scenario.",
+      "bear_case": "Bear scenario.",
+      "entry_condition": "Entry condition.",
+      "stop_note": "Stop condition.",
+      "catalysts": [],
+      "watch": [
+        {"type": "macro", "label": "Crypto fear/greed index", "detail": "Extreme fear = buy zone historically."}
+      ]
+    }
+  ]
+}
